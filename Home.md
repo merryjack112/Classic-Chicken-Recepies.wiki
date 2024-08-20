@@ -61,8 +61,8 @@
 ## Instructions
 ### Prepare the Chicken Salad: 
 * In a large bowl, mix shredded chicken with mayonnaise, Dijon mustard, chopped celery, grapes, and walnuts 
-* Season with salt and pepper to taste
-*  ### Assemble the Sandwiches: 
+* Season with salt and pepper to taste  
+### Assemble the Sandwiches: 
 * Spread chicken salad on a slice of bread and top with another slice
 ### Serve: 
 * Cut sandwiches into halves or quarters, and serve immediately
